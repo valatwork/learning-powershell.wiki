@@ -2,7 +2,7 @@
 
 - [[PowerShell Syntax]]
 
-- [The Help System]
+- [[The Help System]]
 
-- [The Pipeline]
+- [[The Pipeline]]
 
