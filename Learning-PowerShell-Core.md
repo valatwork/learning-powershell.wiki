@@ -92,7 +92,7 @@ $service | Get-Member
 PS C:\lab\ps $service | Select-Object -Property *
 ```
 
-`
+```
 Name                : wuauserv
 RequiredServices    : {rpcss}
 CanPauseAndContinue : False
@@ -109,7 +109,7 @@ ServiceType         : Win32OwnProcess, Win32ShareProcess
 StartType           : Manual
 Site                : 
 Container           : 
-`
+```
 
 The -PassThru parameter can be added to output the object the command is working with
 
