@@ -70,9 +70,12 @@ Get-Help -Name Get-Content -Full
 
 A pipeline is a series of commands connected by pipeline operators. Each pipeline operator sends the results of the preceding command to the next command.
 
+Create a variable
 ```powershell
 $service = Get-Service -DisplayName 'Windows Update'
 ````
+and then pipe it
+
 ```powershell
 $service | Get-Member
 ```
