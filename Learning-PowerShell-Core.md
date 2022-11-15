@@ -7,9 +7,7 @@ LinkedIn learning video: https://www.linkedin.com/learning/learning-powershell-c
 Verb-Noun 
 (DoSomething-ToSomething) 
 
-```powershell
-Get-Verb
-```
+`Get-Verb`
 
 Returns a list of approved verbs, in alphabetical list 
 
@@ -25,9 +23,10 @@ Get-Command
 
 Returns a list of all the commands available on the system
 
-```powershell
-Get-Command -Name 'commandname'
 
+`Get-Command -Name 'commandname'`
+
+```powershell
 Get-Command -Name ping
 ```
 
@@ -43,9 +42,9 @@ Returns the full command name
 
 ## Help System
 
-```powershell
-Get-Help
+`Get-Help`
 
+```powershell
 Get-Help -Name Get-Content -Parameter Tail
 ```
 The following command will open the relevant help page
@@ -55,11 +54,15 @@ Get-Help -Name Get-Content -Online
 
 Help content can be displayed locally on the powershell terminal
 
+To save the help content locally, run
+
+`Update-Help`
+
 ```powershell
-Update-Help
-
 Get-Help -Name Get-Content -Detailed
+```
 
+```powershell
 Get-Help -Name Get-Content -Full
 ```
 
@@ -69,9 +72,11 @@ A pipeline is a series of commands connected by pipeline operators. Each pipelin
 
 ```powershell
 $service = Get-Service -DisplayName 'Windows Update'
-
-$service | Get-Member
 ````
+```powershell
+$service | Get-Member
+```
+
 (**Get-Member allows to see all the methods and properties of every single object in PowerShell**)
 
 ```powershell
