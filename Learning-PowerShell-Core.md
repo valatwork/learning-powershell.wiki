@@ -32,9 +32,11 @@ Get-Command -Name ping
 
 Returns details regarding PING.EXE, as PS can be used to run CMD commands
 
-`CommandType     Name                                               Version    Source                                                                                                          
+```
+CommandType     Name                                               Version    Source                                                                                                          
 -----------     ----                                               -------    ------                                                                                                          
-Application     PING.EXE                                           10.0.19... C:\WINDOWS\system32\PING.EXE`     
+Application     PING.EXE                                           10.0.19... C:\WINDOWS\system32\PING.EXE
+```     
 
 ### Aliases
 
