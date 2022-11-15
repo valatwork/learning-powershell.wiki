@@ -1,4 +1,4 @@
-1. [https://github.com/valatwork/learning-powershell/wiki/Resources](Resources)
+1. [Resources](https://github.com/valatwork/learning-powershell/wiki/Resources)
 
 2. [PS Syntax](https://github.com/valatwork/learning-powershell/wiki/PowerShell-syntax)
 
