@@ -32,6 +32,10 @@ Get-Command -Name ping
 
 Returns details regarding PING.EXE, as PS can be used to run CMD commands
 
+`CommandType     Name                                               Version    Source                                                                                                          
+-----------     ----                                               -------    ------                                                                                                          
+Application     PING.EXE                                           10.0.19... C:\WINDOWS\system32\PING.EXE`     
+
 ### Aliases
 
 ```powershell
@@ -84,8 +88,9 @@ $service | Get-Member
 
 ```powershell
 PS C:\lab\ps $service | Select-Object -Property *
+```
 
-
+`
 Name                : wuauserv
 RequiredServices    : {rpcss}
 CanPauseAndContinue : False
@@ -102,14 +107,15 @@ ServiceType         : Win32OwnProcess, Win32ShareProcess
 StartType           : Manual
 Site                : 
 Container           : 
-```
+`
 
 The -PassThru parameter can be added to output the object the command is working with
 
 ```powershell
 PS C:\lab\ps> Get-Service -DisplayName 'Windows Update' | Start-Service -PassThru
-
+```
+`
 Status   Name               DisplayName                           
 ------   ----               -----------                           
 Running  wuauserv           Windows Update         
-```
+`
