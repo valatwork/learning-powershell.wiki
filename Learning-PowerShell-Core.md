@@ -116,8 +116,8 @@ The -PassThru parameter can be added to output the object the command is working
 ```powershell
 PS C:\lab\ps> Get-Service -DisplayName 'Windows Update' | Start-Service -PassThru
 ```
-`
+```
 Status   Name               DisplayName                           
 ------   ----               -----------                           
 Running  wuauserv           Windows Update         
-`
+```
