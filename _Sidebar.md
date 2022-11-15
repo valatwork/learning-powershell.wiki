@@ -1,7 +1,8 @@
-1. [Resources](https://github.com/valatwork/learning-powershell/wiki/Resources)
+- [[Resources]]
 
-2. [PS Syntax](https://github.com/valatwork/learning-powershell/wiki/PowerShell-syntax)
+- [[PowerShell Syntax]]
 
-3. [The Help System](https://github.com/valatwork/learning-powershell/wiki/Help-System)
+- [The Help System]
 
-4. [The Pipeline](https://github.com/valatwork/learning-powershell/wiki/The-Pipeline)
+- [The Pipeline]
+
