@@ -1,6 +1,6 @@
 LinkedIn learning video: https://www.linkedin.com/learning/learning-powershell-core?u=2056946 
 
-# PS syntax 
+# PowerShell syntax 
 
  
 ## Command structure 
