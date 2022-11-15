@@ -1,1 +1,1 @@
-[Learning PowerShell Core](LinkedIn learning video: https://www.linkedin.com/learning/learning-powershell-core?u=2056946)
+[Learning PowerShell Core](https://www.linkedin.com/learning/learning-powershell-core?u=2056946)
